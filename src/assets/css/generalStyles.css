@@ -1,0 +1,40 @@
+
+.container-box {
+  background-color: white;
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.table-with-row-separator td,
+.table-with-row-separator th {
+  border-bottom: 1px solid rgba(222, 227, 232, 1);
+}
+
+.custom-modal {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(4px); /* o usa blur-sm según necesidad */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.modal-l {
+  height: 550px;
+  max-width: 80vh;
+}
+
+.modal-l div {
+  max-height: 350px;
+}
+
+.modal-m {
+  height: 450px;
+  max-width: 80vh;
+}
+
+.modal-m div {
+  max-height: 35vh;
+}

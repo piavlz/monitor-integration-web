@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@plugin "./hero.js";
+@source "../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Colores de ria-legal-web (output.css) que usan los componentes del mantenedor */
+:root {
+  --color-romero: #35ab6b;
+  --color-romero-secondary: #8aea87;
+  --color-romero-negativo: #3a4443;
+  --color-romero-gris: #a8b2ae;
+  --gris-romero-neutro: #adacaa;
+  --gris-romero-claro: #ecede8;
+  --color-gray-bg: rgba(248, 249, 250, 1);
+  --color-negativo: #3a4443;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-gray-bg);
+  color: var(--color-romero-negativo);
+}
+
+/* Botones de ria-legal-web (input.css) */
+.principal-button {
+  background-color: #ecede8;
+  color: #3a4443;
+  align-items: center;
+  gap: 8px;
+  transition: 0.25s;
+  border-color: #3a4443;
+  border-width: 1px;
+}
+
+.principal-button img {
+  transition: 0.25s;
+  filter: brightness(0) invert(0);
+}
+
+.principal-button:hover {
+  background-color: #3a4443;
+  color: white;
+}
+
+.principal-button:hover img {
+  filter: brightness(0) invert(1);
+}
+
+.secondary-button {
+  background-color: white;
+  color: #858b8b;
+  align-items: center;
+  gap: 8px;
+  transition: 0.25s;
+  border-color: #858b8b;
+  border-width: 1px;
+}
+
+.secondary-button img {
+  transition: 0.25s;
+}
+
+.secondary-button:hover {
+  background-color: #aeb1b1;
+  color: white;
+}
+
+.secondary-button:hover img {
+  filter: brightness(0) invert(1);
+}
